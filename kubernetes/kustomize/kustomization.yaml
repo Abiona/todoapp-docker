@@ -1,0 +1,10 @@
+resources:
+  - db/db-deploy.yaml
+  - db/db-service.yaml
+  - db/db-config.yaml  
+  - backend/backend-deploy.yaml
+  - backend/backend-service.yaml
+  - backend/backend-config.yaml
+  - frontend/frontend-deploy.yaml
+  - frontend/frontend-service.yaml
+  - frontend/frontend-config.yaml
